@@ -305,4 +305,10 @@ Some ideas for improving the audio experience include:
 
 ## 💭Reflection
 
-_To be filled out in a few weeks!_
+This felt like the polar opposite of [Week #5](../week-5-cognitive-reloading/#reflection). Weather Rock hands work back to the user, but the "black-tie approach" takes building the hot dog off the guest entirely, so they can mingle instead of standing in line. For a one-hour lunch for 75 people, I think that trade makes sense. The cost is that all that work lands on the servers instead, and their list of responsibilities got long enough that "too many cooks in the kitchen" is a real risk. This was also the first project that made me thing of "people logistics" as design, which was mentioned as a real thing in class, so cool to dip my toes into that.
+
+A lot of [Week #6](../week-6-multisensory-space/) carried over here too. There, I figured smell works best as an ambient signal for a place, and taste can only confirm something after you've already committed. Hiding the kitchen in Fen's Cafe broke the ambient part, since the hot dog smell wouldn't really reach the lobby, so the cloche lift turns smell into a little reveal at the table instead.
+
+I also was super proud of myself for the Old Frankshioned. Definitely not for tasting, but for really getting hands-on and chasing an idea to its limits. The whole process of infusing a whiskey with hot dogs, then designing and building a cocktail with all sorts of nasty ingredients that (sort of) came together was probably the most satisfied I've been with a project this semester. Maybe it's the hands-on, physical design aspect, but overall... glad I went down that rabbit hole.
+
+The thing I'd want to think about more is the status tiers. The Noble toppings and the Hero herald are fun if you have the pass, but I wonder if Tourist-pass guests would feel left out at a festival that's supposed to be for everyone.

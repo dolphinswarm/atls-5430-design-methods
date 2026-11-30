@@ -245,4 +245,8 @@ void main()
 
 ## 💭Reflection
 
-TODO
+Definitely didn't commit as much as I would've liked due to life circumstances on this week, unfortunately. I hit the goal, just not on time: it took about two and a half hours instead of two. Part of that was the echo trails, which weren't in the plan at all, and then fixing everything as it broke.
+
+This week I finally made my own structure, which I've been yelling at myself to do since my [Week #2](../week-2-future-of-visual-design/#reflection) and [Week #3](../week-3-teach-me-teach-you/#reflection) reflections. The seven-step plan, plus the "one tinker at a time" idea from [Week #4](../week-4-trust-the-process/#part-4-the-practice), meant every step worked before I moved on, so each time something broke later, it was in whatever I'd just added. Going off-plan for the trails was fine, since the plan was mostly about how to work in small steps.
+
+The bugs were also the good kind of friction from [Week #4](../week-4-trust-the-process/#reflection). `Hash()` falling apart once `uTime` got into the thousands was annoying, but figuring out why taught me that `sin()` breaks down on huge numbers, and the fix was a single `mod()`. That's a big contrast to Strudel in [Week #3](../week-3-teach-me-teach-you/), where I struggled just to get started. Part of it is that I already knew TouchDesigner from undergrad and the film studio, so going back to my "maybe I'm not the audience" point from Week #3, I'm a lot closer to TouchDesigner's audience than Strudel's.

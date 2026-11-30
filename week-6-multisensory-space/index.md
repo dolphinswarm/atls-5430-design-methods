@@ -165,4 +165,8 @@ Relating this back to my feedback and possible iterations:
 
 ## 💭Reflection
 
-I was
+One thing I mention above is, for this project, my personal biases REALLY came through on this one. The class feedback showed how much of my own experience got baked in. I've only ever driven myself to the DMV, so I designed for a solo driver walking out to their car, and never thought about carpoolers, people taking public transit, or riding a bike, or someone whose registration isn't done yet and legally can't drive there in the first place. These people wouldn't have the "car door" experience I tout so much. Relating this to previous weeks, in my [Week #2 Reflection](../week-2-future-of-visual-design/#reflection) I said the takeaway was to keep humanity at the center of the design process; this time there was a human at the center, but it was basically just me. Also, in [Week #1](../week-1-magical-interface/#reflection) I worried about building everything off one interview with Annaleise, and here I didn't even have that, just my own memories of the DMV.
+
+Going back to Part 1, O.Noir showed me that taking away sight made smell, touch, and sound impossible to miss. The no-signs rule did something similar to the Off-Ramp: without signs, it got really obvious how much a space leans on them to tell people what it's for. That's why signifiers ended up being the weakest part when I looked at it through Norman's lens in Part 3. The Off-Ramp would probably end up with a sign taped to the door at some point, which is exactly the kind of augmented signifier I went looking for in [Week #8](../week-8-imagined-affordances-and-signifiers/), and what was against the requirements here.
+
+The question I still don't have a good answer for is whether making the space optional fixes things, or just turns it into the Lobby 2.0 that the feedback warned about.

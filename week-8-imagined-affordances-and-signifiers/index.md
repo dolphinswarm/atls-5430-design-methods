@@ -151,4 +151,10 @@ _Blender animation: a Cybertruck hauling The Thinker heads into the garage, and 
 
 ## 💭Reflection
 
-_Will fill out after critique!_
+The Street View digging helped WAY more than I expected going in. To relate to "Design Is Storytelling", each helped paint a narrative for WHY each item existed in the first place. The flap was sitting off to the side back in 2024, the "stop engine" sign has been up since at least 2017 because of the building's fragrance-free policy, and the clearance bar used to be 8'2" before it got lowered. I went in laughing at the "FUMES" sign and came out feeling a little bad about it, since it's probably there for someone with asthma or a chemical sensitivity. That said, the idea of some dude's tall-ass truck getting stuck in the parking garage due to the clearance bar is just objectively hilarious.
+
+For the flap, I admitted the buttons weren't the most minimal fix; the internal limiters would've been. I went with buttons anyway because limiters can still be forced or broken, and buttons take the hand out of the equation entirely. That goes the opposite direction from [Week #5](../week-5-cognitive-reloading/#reflection), where the whole point was handing work back to the user. But in Week #5, I also landed on cognitive reloading only working if someone wants the skill back, and nobody wants to get better at sliding a weather flap.
+
+This also ties back to [Week #6](../week-6-multisensory-space/), where I related Norman's Chapter 4 to my own design. This week was spotting those same ideas out in the wild. The Off-Ramp's one-way door is a forcing function in the same family as the clearance bar, and the flap has the same problem I found in the Off-Ramp: no feedback before you commit. You only find out the door is one-way, or that the flap comes off, once it's too late.
+
+It also makes me wonder whether augmented signifiers count as failures, or just iteration on a specific design. Needing to tell people "HEY DUMMY, DO X THING": is that a design problem, or is it just necessary sometimes?

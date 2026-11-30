@@ -201,3 +201,16 @@
     }
   })();
 </script>
+
+<script>
+  // Looping clips (video.autoplay-loop, e.g. week 7's dog) start on their own
+  // only when the viewer hasn't asked for reduced motion. They're muted and
+  // keep their controls, so they can always be paused.
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.querySelectorAll("video.autoplay-loop").forEach(function (video) {
+      var playing = video.play();
+      if (playing && playing.catch) playing.catch(function () {});
+    });
+  });
+</script>
