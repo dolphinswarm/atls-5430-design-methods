@@ -13,7 +13,11 @@ week's write-up, sketches, and prototypes.
 {%- for w in site.data.weeks %}
   <li class="week-entry">
     <span class="week-num" aria-hidden="true">{{ w.num }}</span>
+    {%- if w.thumb %}
     <img class="week-thumb" src="{{ w.thumb | relative_url }}" alt="" width="640" height="400"{% if forloop.index > 3 %} loading="lazy"{% endif %}>
+    {%- else %}
+    <span class="week-thumb week-thumb-empty" aria-hidden="true"></span>
+    {%- endif %}
     <div class="week-text">
       <h3><a href="{{ w.url | relative_url }}"><span class="sr-only">Week {{ w.num }}: </span>{% if w.wip %}🏗️{% endif %}{{ w.title }}</a></h3>
       <p>{{ w.note }}</p>

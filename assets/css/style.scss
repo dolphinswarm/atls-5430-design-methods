@@ -328,6 +328,19 @@ body {
   border-left: 4px solid var(--accent-2);
 }
 
+/* ---- lyrics (week 12): a paragraph tagged {: .lyrics} keeps its line
+   breaks, and sits in the heading serif so the sung words read apart from
+   the commentary around them ---- */
+
+.main-content p.lyrics {
+  margin: 1.25rem 0 1.5rem;
+  white-space: pre-line;
+  color: var(--ink);
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
 /* ---- tables ---- */
 
 .main-content table {
@@ -498,6 +511,14 @@ body {
   aspect-ratio: 16 / 10;
   margin: 0;
   object-fit: cover;
+}
+
+/* a week with no thumbnail yet: an empty sheet the same size, dashed so it
+   reads as "still to come" rather than a broken image */
+.main-content .week-entry .week-thumb-empty {
+  display: block;
+  background: var(--sunken);
+  border: 1px dashed var(--rule);
 }
 
 .week-text {

@@ -5,7 +5,7 @@
 #   title: link text
 #   url:   the week's folder, with a trailing slash
 #   note:  one line under the title on the home page
-#   thumb: 640x400 image in assets/thumbs/
+#   thumb: 640x400 image in assets/thumbs/ (leave it out for an empty placeholder box)
 #   wip:   true while the week is still in progress (shows 🏗️)
 
 - num: "01"
@@ -73,4 +73,9 @@
   url: week-11-sketch-design-green-machines/
   note: A mini-swamp at the end of farm drains, to filter water like the Great Black Swamp once did.
   thumb: assets/thumbs/week-11.jpg
+
+- num: "12"
+  title: "Final Sprint: 12:09 am"
+  url: week-12-final-sprint-1209-am/
+  note: A song about my own songwriting process, told as a design process.
   wip: true
