@@ -26,184 +26,61 @@ _Time it for a **3-4 minute presentation**. Ideally, it covers the basic flow of
 
 _Final presentations are offsite at Wild Provisions Beer Project, during the last class period (12/2, 5:20-7:50 pm)._
 
-**Format:** an original song on banjo, performed live with audio-reactive TouchDesigner visuals.
-
----
-
-## 🎵The Song
+## 🪕The Story: "12:09 am" - A Song About My Own Songwriting Process
 
 <!-- TODO: recording or video of the 12/2 performance -->
 
-| | |
-| --- | --- |
+|                  |                                                          |
+| ---------------- | -------------------------------------------------------- |
 | **Key / tuning** | B minor · Double C tuned down a half step (f# B F# B C#) |
-| **Tempo** | 104 BPM, 4/4 |
-| **Length** | 96 bars, about 3:42 |
+| **Tempo**        | 104 BPM, 4/4                                             |
+| **Length**       | 97 bars, about 3:44                                      |
 
 <!--
 Outline (hidden on the live site):
 - What the song is: my own songwriting process, as a design process. Songwriting = designing music for myself, so I'm the user.
-- The problem: perfectionism and self-confidence keep the words inside, so the result is empty notebooks and procrastination. (Notion: Song Map, "My notes 11/28")
-- POV / How might I: "fill the notebook before it's perfect?"
+- Original song on banjo, performed live with audio-reactive TouchDesigner visuals.
 - The title: an analog clock at 12:09 can't say am or pm, so the title has to. At 12:00 the hands are pressed together like praying hands; at 12:09 they've just started to come apart.
--->
-
-### 🗺️Song Map
-
-The whole song lives in one world: my room, one night, from just past midnight to dawn. The verses walk through the design stages, and the two choruses are the same melody, first hummed and then sung out loud.
-
-| Section | Bars | Stage |
-| --- | --- | --- |
-| Intro | 8 | |
-| Verse 1 | 8 | Empathize |
-| Interlude | 4 | |
-| Verse 2 | 8 | Define → Ideate |
-| Interlude | 4 | |
-| Chorus 1 (hummed) | 8 | |
-| Interlude | 8 | |
-| Verse 3 | 8 | Prototype → Test |
-| Interlude (dawn) | 4 | |
-| Verse 4 | 8 | Assess |
-| Interlude | 4 | |
-| Final chorus (out loud) | 16 | Assess → iterate |
-| Ending | 8 | Back to 12:09 |
-
-## 🫂Empathize: Verse 1
-
-Purple sky I plugged in
-Clock won't say if it's day or night
-Pages of arrows to nowhere
-Nothing's wrong if it stays inside
-{: .lyrics}
-
-<details class="contraband" markdown="1">
-  <summary>Annotated</summary>
-  <div class="body" markdown="1">
-
-| Line | What it means | Stage |
-| --- | --- | --- |
-| Purple sky I plugged in | The LED string I put up a while ago is the only sky I've got: a sky with a power cord. "Plugged in" also = online, the screens all night. (Replaced "hung up," which critics heard as a phone call.) | Empathize: observe |
-| Clock won't say if it's day or night | Curtains shut, and an analog clock at 12:09 can't tell me am or pm (why the title needs "am"). Shows late night without naming a time. | Empathize: observe |
-| Pages of arrows to nowhere | Word maps with no actual words: planning as a way of not writing. After the clock line, also the clock's hands going nowhere. Plants the page early. | Empathize: engage |
-| Nothing's wrong if it stays inside | The why: perfectionism. If it never leaves my head, it can't be bad. | Empathize: engage (the why) |
-
-  </div>
-</details>
-
-<!--
-Outline (hidden on the live site):
-- The user is me, so empathy is mostly immersing in myself (d.school: observe, engage, immerse).
--->
-
-## 🎯Define, then 💡Ideate: Verse 2
-
-All the arrows branched
-From six elemental words
-Every margin full of maybes
-Scribbled 'til the lines all blurred
-{: .lyrics}
-
-<details class="contraband" markdown="1">
-  <summary>Annotated</summary>
-  <div class="body" markdown="1">
-
-| Line | What it means | Stage |
-| --- | --- | --- |
-| All the arrows branched | V1's arrows point nowhere, but they all start somewhere: every word map grows out from its center. | Define |
-| From six elemental words | The define step: every arrow traces back to the six words of the assignment prompt (empathize, define, ideate, prototype, test, assess), the building blocks of the process. An Easter egg for the class; for everyone else, a specific mystery. | Define |
-| Every margin full of maybes | Going wide: ideas I haven't judged yet, crammed into every margin. | Ideate |
-| Scribbled 'til the lines all blurred | Volume and the late hour: brainstorming until my eyes give out. | Ideate |
-
-V1 → V2 turn: V1's pages of arrows go nowhere; V2 traces them to the few words at the center (define), then fills every margin around them (ideate). It stays on the page, in the room, and tells the listener early that this is a song about writing. (Replaced the archaeology version, which all four blind critics flagged.)
-
-  </div>
-</details>
-
-## 🤐Chorus 1: Not Out Loud
-
-Hmm, biting down on the outrage, hmm
-Hmm, so I don't wake my roommates, hmm
-Not out loud
-{: .lyrics}
-
-<!--
-Outline (hidden on the live site):
-- Hummed with my mouth nearly closed: 12:09 am, hands together, words held in.
-- "Outrage" is a huge word for a tiny problem.
-- Same melody as the final chorus, so the arc is something you can hear.
--->
-
-## 🌙Prototype, then Test: Verse 3
-
-Built a moon last night
-Never got it off the ground
-Called out into the craters
-And they swallowed every vowel
-{: .lyrics}
-
-<details class="contraband" markdown="1">
-  <summary>Annotated</summary>
-  <div class="body" markdown="1">
-
-| Line | What it means | Stage |
-| --- | --- | --- |
-| Built a moon last night | True story: the moon-landing draft of this song (11/28). A big, ambitious prototype. | Prototype |
-| Never got it off the ground | Project idiom: it never launched. | Prototype |
-| Called out into the craters | The test, in the moon's own logic: shout into it and listen for an echo. | Test |
-| And they swallowed every vowel | Nothing came back. The gut test fails: my voice got swallowed by the big metaphor. | Test |
-
-V3 → V4: "last night" sets up V4 as the morning after: the rebuild (this song) in daylight.
-
-  </div>
-</details>
-
-## 🌅Assess: Verse 4
-
-Finally threw back the curtains
-Sunlight spilling on the page
-Pencil smudges, crossed-out lines
-Not a single one I'd rephrase
-{: .lyrics}
-
-<details class="contraband" markdown="1">
-  <summary>Annotated</summary>
-  <div class="body" markdown="1">
-
-| Line | What it means | Stage |
-| --- | --- | --- |
-| Finally threw back the curtains | Answers V1: the curtains that were shut for a week are open. "Finally" shows the time that passed. | Assess |
-| Sunlight spilling on the page | Real light pours in and replaces V1's purple LED sky. Now I can tell it's day: the night is over. "Spilling" = it gets in before I'm ready. | Assess |
-| Pencil smudges, crossed-out lines | Daylight shows what's actually there, concretely. The wrongs V1 kept inside are out on the page. | Assess |
-| Not a single one I'd rephrase | The verdict: I own it. Perfectionism flipped, the mistakes stay because they're mine. "Rephrase" = revising, the craft itself. | Assess |
-
-V1 → V4 turn: V1 kept everything inside so nothing could be wrong. V4 opens the curtains, shows the wrongs, and keeps every one. Confident into the final chorus; the outro loop back to 12:09 carries the rest.
-
-  </div>
-</details>
-
-## 📣Final Chorus: Out Loud
-
-Ahh, fuck it, they're awake by now, ahh
-Ahh, might as well sing it out loud, ahh
-Out loud!
-Ahhhh
-Ahhhh
-{: .lyrics}
-
-<!--
-Outline (hidden on the live site):
-- Same melody as Chorus 1, but sung: dawn, hands apart, mouth open.
-- Verse 3 swallowed every vowel, Chorus 1 has none, and this one is all vowel.
 - The ending loops back to 12:09 the next night: the process keeps going.
 -->
 
-## 🪕The Music
+I decided to tie in the song with my final for ATLS 5660: Creative Code, and have them work in tandem. For that class, my final project is a tech demo of projection-mapping onto my banjo while I play it; the idea is to use an Orbbec Femto Bolt TOF/IR camera to track the banjo's position and orientation, and then use TouchDesigner to project onto it in real time. Ableton is also used to "power" the song, used for backing tracks, live effects, and connecting directly to TouchDesigner for audio-reactivity.
+
+However, no amount of fancy projection-mapping-banjo tech is going to stand up on its own; it needs a song. Since I am a hobbyist singer-songwriter, I wanted to tie in that skill for this final sprint, and combine the two projects into one. Thus, I decided to write a song about my own songwriting process. After all, songwriting is basically music + word design, so the design process is already baked in. Also, it's been a while since I wrote a song, so I wanted to try flexing the muscle again / shake off some of the rust.
+
+The result is "12:09 am", shown above.
+
+## 🎵About the Song
+
+The song takes place over one night in my room, from just past midnight (hence "12:09 am"). I'm trying to write, but perfectionism keeps every word stuck in my head, because if it never comes out, it can't be wrong. The verses walk through the design process, from empathize to assess, and the two choruses share one melody: first hummed with my mouth shut so I don't wake my roommates, then sung out loud once the sun's up and I've stopped caring whether it's perfect. The title comes from the clock on my wall: at 12:09, an analog clock can't tell you if it's am or pm, so the title has to.
+
+### 📃Annotated Lyrics
+
+**[Annotated lyrics, line by line →](lyrics/)**
+
+## 🛠️The Process
+
+So right off the bat, part of the challenge was the subject matter. The song was several layers of meta: it's a song → about songwriting, which → is a design process for music and words, but also → is a specific songwriting story to highlight how that process went for THIS SONG. It's an ouroboros!
+
+### ✍️Writing It
 
 <!--
 Outline (hidden on the live site):
-- Why banjo in double C (tuned down), and the verse walkdown references (Summer Skin, What We Left Behind).
+- The problem, in my own words (Notion, "My notes 11/28"): perfectionism and self-confidence keep the words inside, so the result is empty notebooks and procrastination. "I can't fuck up if I don't start."
+- How might I fill the notebook before it's perfect?
+- The moon-landing draft (11/28): big and ambitious, never got off the ground. "I killed the project for a bit. Need to re-think this." It ended up as Verse 3.
+- The rebuild rule: one world (my room, one night), show the time but never state it, chorus in plain words.
+- Studying my own voice from my older songs: my first lines are usually better, and revising makes them generic. Keep the first weird version.
+- Blind critics: specific line fixes live in the annotations; the performance notes (palm-mute chorus 1, a beat of silence before "fuck it," commit to the ahhs) shaped how I play it.
+-->
+
+### 🎼The Music
+
+<!--
+Outline (hidden on the live site):
+- Why banjo in double C (tuned down), and the verse walkdown references (Summer Skin, What We Left Behind, Champagne Supernova). What We Left Behind is also the lyric-meter model.
 - The verse is a B pedal with one finger walking down the 3rd string; the chorus lifts to a loop in F#.
-- How the arrangement was built and counted in Ableton (96 bars).
+- How the arrangement was built in Ableton: the locators are the source of truth (97 bars, plus a 2-bar click lead-in on a headphones-only track).
 -->
 
 <details class="contraband" markdown="1">
@@ -214,22 +91,24 @@ Frets are listed 4th-3rd-2nd-1st string. The 5th string is always open (an f# dr
 
 **Verse:** a B pedal on the open 4th string, with one finger walking down the 3rd string.
 
-| Bar 1 | Bar 2 | Bar 3 | Bar 4 |
-| --- | --- | --- | --- |
+| Bar 1           | Bar 2               | Bar 3         | Bar 4         |
+| --------------- | ------------------- | ------------- | ------------- |
 | Bsus2 `0-0-0-0` | Bmaj7sus2 `0-4-0-0` | Bm7 `0-3-0-1` | Bm6 `0-2-0-1` |
 
-Into the chorus, the last bar of verses 2 and 4 swaps Bm6 for C#7sus4 `2-2-0-0`, and the interlude ramps through E `5-5-5-0`.
+Into the chorus, the 4-bar interlude after verses 2 and 4 ramps up instead of idling, ending on E `5-5-5-0` (one fret from the chorus's Emaj13, so it previews the chorus) and C#7sus4 `2-2-0-0`.
 
 **Chorus:** a 4-bar loop in F#.
 
-| Bar 1 | Bar 2 | Bar 3 | Bar 4 |
-| --- | --- | --- | --- |
+| Bar 1         | Bar 2            | Bar 3            | Bar 4                                |
+| ------------- | ---------------- | ---------------- | ------------------------------------ |
 | F#5 `7-7-7-0` | F#maj7 `7-7-6-0` | Emaj13 `5-5-4-0` | Dmaj13 `3-3-0-0` → C#7sus4 `2-2-0-0` |
+
+C#7sus4 pulls back to F#5 on every loop. Out of the chorus: F#5 → Bsus2 `0-0-0-0`.
 
   </div>
 </details>
 
-## 🕰️The Visuals
+### 🕰️The Visuals
 
 <!-- TODO: screenshots or a capture of the TouchDesigner show -->
 
@@ -237,25 +116,18 @@ Into the chorus, the last bar of verses 2 and 4 swaps Bm6 for C#7sus4 `2-2-0-0`,
 Outline (hidden on the live site):
 - Built on the TouchDesigner show system from Week 10 (../week-10-skills-growth-milestone/).
 - A clock face for the title: hands pressed together at 12, coming apart at 12:09, fully apart at 6:00 (dawn) in the final chorus.
-- The dial is a container: everything stays inside the circle ("nothing's wrong if it stays inside") until light spills past the edge in Verse 4 and the circle breaks in the final chorus.
+- The look: everything drawn in pencil (double strokes, wobble, paper grain). Lines only "boil" where the lyrics are restless (V1b, V2, V3). A photo of my real clock bookends the song: the real room at the start and end, the pencil page in between.
+- The dial is a container: everything stays inside the circle ("nothing's wrong if it stays inside") until the curtains split and light spills past the edge in Verse 4. In the final chorus the page burns and the fire rises free.
+- Section by section: stars switch on (the plugged-in sky), a word map with no words (V2), the moon that won't rise (V3), stars switch off at dawn, V2's scribbles and V1's crossed-out arrows come back and stay (V4).
 - The fire is audio-reactive: capped in Chorus 1, inverted in Verse 3 (the louder I sing, the darker it gets), and fully following my voice in the final chorus.
-- Cueing: "I don't have 3 hands," so one timer walks the section list from a single trigger.
--->
-
-## 🔁How It Came Together
-
-<!--
-Outline (hidden on the live site):
-- The song itself went through the design process: the moon-landing draft (11/28) was a prototype that failed.
-- Testing with blind critics: "hung up" read as a phone call (became "plugged in"), and the archaeology verse got flagged by all four.
-- Lessons from my own songwriting voice: my first lines are usually better, and revising tends to make them generic. Keep the first weird version.
-- Idea Bin quotes worth using: "I can't fuck up if I don't start," "Not perfect, but better," "I killed the project for a bit. Need to re-think this."
+- Cueing: "I don't have 3 hands," so the visuals follow Ableton's transport and locators. A 4-button foot pedal (Chocolate Plus) handles play/stop, restart, color cycle + afterimage, and big reverb.
 -->
 
 ## 🎤The Performance
 
 <!--
 Outline (hidden on the live site):
+- This is the Assess stage for the making process, the way Verse 4 is for the song.
 - How 12/2 at Wild Provisions went. Did the hum-to-shout contrast land live?
 - Anything that broke or surprised me with the visuals.
 -->
