@@ -407,11 +407,11 @@ body {
   font-size: 0.94rem;
 }
 
-/* A portrait photo would fill a whole phone screen at full width, so cap
-   its height instead. */
-.main-content img.tall {
+/* Supporting photos (like the ones in the lyric notes) stay small so they
+   don't take over the text around them. */
+.main-content img.photo-small {
   width: auto;
-  max-height: min(60vh, 480px);
+  max-height: 260px;
 }
 
 /* ---- code ---- */

@@ -18,12 +18,12 @@ Nothing's wrong if it stays inside
 
 - **Purple sky I plugged in** _(observe)_: I have a string of LED lights surrounding the ceiling of my room, and I turn them on at night; I had the color set to purple on the night of writing. I.e., "My room was purple because I had purple LED lights plugged in".
 
-  ![My bedroom ceiling lit purple by a string of LED lights, with band posters on the walls and the curtains shut](../img/room-lights.jpg)
+  ![My bedroom ceiling lit purple by a string of LED lights, with band posters on the walls and the curtains shut](../img/room-lights.jpg){: .photo-small}
   _The purple sky in question._
 
 - **Clock won't say if it's day or night** _(observe)_: I have an analog clock made out of a vinyl record (Fins up!). I was looking around the room and saw the clock was 12:09, and thought "theoretically, if the curtains were closed in my room and someone didn't know the time, they couldn't tell if it was AM or PM from that clock." It's meant to convey late night without naming a time.
 
-  ![A wall clock cut from a black vinyl record, with a Miami Dolphins logo and a small white clock face in the middle](../img/dolphin-analog-clock.jpg){: .tall}
+  ![A wall clock cut from a black vinyl record, with a Miami Dolphins logo and a small white clock face in the middle](../img/dolphin-analog-clock.jpg){: .photo-small}
   _The clock. 12:09 looks exactly the same at night and in the morning._
 - **Pages of arrows to nowhere** _(engage)_: I like to do word association maps when writing, since they help jog my creativity with synonyms, metaphors, etc. Though, when writing this song, I did several word association maps and still had no lyrics at one point; hence, pages of arrows to nowhere. Also, after the clock line, it's the clock's hands (could be seen as arrows) going nowhere.
 - **Nothing's wrong if it stays inside** _(engage: the why)_: Perfectionism. If it never leaves my head, it can't be visibly seen as bad.
