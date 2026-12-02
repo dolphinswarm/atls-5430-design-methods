@@ -25,7 +25,12 @@ Nothing's wrong if it stays inside
 
   ![A wall clock cut from a black vinyl record, with a Miami Dolphins logo and a small white clock face in the middle](../img/dolphin-analog-clock.jpg){: .photo-small}
   _The clock. 12:09 looks exactly the same at night and in the morning._
+
 - **Pages of arrows to nowhere** _(engage)_: I like to do word association maps when writing, since they help jog my creativity with synonyms, metaphors, etc. Though, when writing this song, I did several word association maps and still had no lyrics at one point; hence, pages of arrows to nowhere. Also, after the clock line, it's the clock's hands (could be seen as arrows) going nowhere.
+
+  ![A handwritten word association map on lined notebook paper, branching out from "Writing this song" to ideas like my room, night (12:09 am), LED lights, spaceship, moon, clock, songwriting is design, and lyrics not coming thru because of perfectionism](../img/example-wordmap.jpg){: .photo-small}
+  _One of the word maps for this song. Tap to read it full size._
+
 - **Nothing's wrong if it stays inside** _(engage: the why)_: Perfectionism. If it never leaves my head, it can't be visibly seen as bad.
 
 ## 🎯Verse 2 · Define, then Ideate
