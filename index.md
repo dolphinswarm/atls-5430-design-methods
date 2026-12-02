@@ -26,7 +26,8 @@ week's write-up, sketches, and prototypes.
 {%- endfor %}
 </ol>
 
-(🏗️ = WIP)
+{% assign wip_weeks = site.data.weeks | where: "wip", true %}
+{% if wip_weeks.size > 0 %}(🏗️ = WIP){% endif %}
 
 ---
 
