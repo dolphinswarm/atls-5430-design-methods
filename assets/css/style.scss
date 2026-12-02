@@ -407,6 +407,13 @@ body {
   font-size: 0.94rem;
 }
 
+/* A portrait photo would fill a whole phone screen at full width, so cap
+   its height instead. */
+.main-content img.tall {
+  width: auto;
+  max-height: min(60vh, 480px);
+}
+
 /* ---- code ---- */
 
 .main-content code {
