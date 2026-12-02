@@ -17,8 +17,8 @@ Nothing's wrong if it stays inside
 {: .lyrics}
 
 - **Purple sky I plugged in** _(observe)_: I have a string of LED lights surrounding the ceiling of my room, and I turn them on at night; I had the color set to purple on the night of writing. I.e., "My room was purple because I had purple LED lights plugged in".
-- **Clock won't say if it's day or night** _(observe)_: I have an analog clock made out of a vinyl record (Fins up!). I was looking around the room and saw the clock was 12:09, and thought "theoretically, if the curtains were closed in my room and someone didn't know the time, they couldn't tell if it was AM or PM from that clock. It's meant to convey late night without naming a time.
-- **Pages of arrows to nowhere** _(engage)_: I like to do word association maps when writing, since they help jog my creativity with synonyms, metaphors, etc. Though, when writing this song, I did several word association maps and still had no lyrics at one point; hence, pages of arrows to nowhere. Also, after the clock line, also the clock's hands (could be seen as arrows) going nowhere.
+- **Clock won't say if it's day or night** _(observe)_: I have an analog clock made out of a vinyl record (Fins up!). I was looking around the room and saw the clock was 12:09, and thought "theoretically, if the curtains were closed in my room and someone didn't know the time, they couldn't tell if it was AM or PM from that clock." It's meant to convey late night without naming a time.
+- **Pages of arrows to nowhere** _(engage)_: I like to do word association maps when writing, since they help jog my creativity with synonyms, metaphors, etc. Though, when writing this song, I did several word association maps and still had no lyrics at one point; hence, pages of arrows to nowhere. Also, after the clock line, it's the clock's hands (could be seen as arrows) going nowhere.
 - **Nothing's wrong if it stays inside** _(engage: the why)_: Perfectionism. If it never leaves my head, it can't be visibly seen as bad.
 
 ## 🎯Verse 2 · Define, then Ideate
@@ -42,7 +42,7 @@ Not out loud
 {: .lyrics}
 
 - **Hmm** _(the frame)_: Humming = singing with my mouth shut. No vowels at all.
-- **Biting down on the outrage**: Holding in the anger for myself at not having the song done, or even the idea solidified.
+- **Biting down on the outrage**: Holding in the anger at myself at not having the song done, or even the idea solidified.
 - **So I don't wake up my roommates**: A literal reason I'm quiet (especially while I was recording the video!), and the cover story/excuse for perfectionism. Shows night again.
 - **Not out loud**: The tag, hummed. Sets up "Out loud!" in the final chorus.
 
@@ -86,6 +86,8 @@ Ahhhh
 - **Might as well sing it out loud**: The offhand shrug. "Sing" = the "it" is this song, and "out loud" is again owning it, whatever the imperfections.
 - **Out loud!**: The tag, shouted back: chorus 1's "Not out loud" with the "not" dropped.
 - **Ahhhh**: The wordless release.
+
+Then the outro loops back to 12:09 the next night, because the process keeps going: assessing one song is where empathizing for the next one starts.
 
 ---
 
