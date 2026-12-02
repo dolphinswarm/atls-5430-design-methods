@@ -28,13 +28,7 @@ _Final presentations are offsite at Wild Provisions Beer Project, during the las
 
 ## 🪕The Story: "12:09 am" - A Song About My Own Songwriting Process
 
-<!-- TODO: recording or video of the 12/2 performance -->
-
-|                  |                                                          |
-| ---------------- | -------------------------------------------------------- |
-| **Key / tuning** | B minor · Double C tuned down a half step (f# B F# B C#) |
-| **Tempo**        | 104 BPM, 4/4                                             |
-| **Length**       | 97 bars, about 3:44                                      |
+<video src="img/performance.mp4" width="1280" height="720" poster="img/performance.jpg" controls playsinline preload="none" aria-label="Performance of 12:09 am on banjo, with visuals projected onto the banjo head"></video>
 
 <!--
 Outline (hidden on the live site):
@@ -60,32 +54,35 @@ The song takes place over one night in my room, from just past midnight (hence "
 
 ## 🛠️The Process
 
-So right off the bat, part of the challenge was the subject matter. The song was several layers of meta: it's a song → about songwriting, which → is a design process for music and words, but also → is a specific songwriting story to highlight how that process went for THIS SONG. It's an ouroboros!
-
 ### ✍️Writing It
 
-Songwriting is basically designing music for myself, so I'm the user, and the empathy step was mostly me being honest about why I haven't been writing. On 11/28 I wrote it out by hand. Perfectionism and self-confidence keep the words in my head, and I end up with empty notebooks and a lot of procrastination. Or, as I put it at one point, "I can't fuck up if I don't start." So my How Might I became "how might I fill the notebook before it's perfect?"
+So right off the bat, part of the challenge was the subject matter. The song was several layers of meta: it's a song → about songwriting, which → is a design process for music and words, but also → is a specific songwriting story to highlight how that process went for THIS SONG. It's an ouroboros!
 
-My first draft was a big, ambitious moon-landing metaphor, and it flopped. I killed the project for a bit to rethink it, but the failed draft ended up as Verse 3 ("Built a moon last night / Never got it off the ground").
+Also, with design, I had to answer "who is this song for?" This is a question that comes up all the time with song writing (i.e., "who is your audience?" or "what did you write this song to do?"), but the advice I always have gotten is it's for only one person: the songwriter. I had to fight the urge to say "oh, this is for a final project, so the target audience is my classmates and instructor", which would've led to me writing a song to appease, not to express.
 
-Before rebuilding, I went back through my older songs, the ones I'd actually call finished, to figure out what my writing voice is. Most of them have one big nature or sky metaphor and a lot of rhyme, and the best ones have a blunt, conversational line that cuts through the imagery. My biggest weak spot is that my first lines are usually better than what I revise them into. I keep swapping them out for something prettier and vaguer. So I gave myself a few rules for the rebuild:
+I had to be honest about my own songwriting process, and that meant being honest about my own perfectionism and self-confidence issues, especially within the realm of songwriting. I had to empathize with myself, and then define the problem (what the song's about), ideate solutions (experiment with chords, do lyric-writing exercises, write lyrics, etc.), prototype them, test them, and assess how it went / turned out. Like I said - songwriting is a design process.
 
-- One world: my room, one night, from just past midnight to dawn.
-- Show the time, never state it. The title is the only place "12:09 am" shows up.
-- Plain words in the chorus.
-- Keep the first weird version of a line.
+As mentioned above, perfectionism / self-confidence issues are a big detriment to my songwriting process, and that ended up being a large focus of the story. I started working on this song the Thursday after our Week 11 class (11/21), but I didn't get very far before Thanksgiving break; it took me a whole weekend to figure out the chords/riffs because I was being WAAAY to specific with banjo tuning, the song's key/tempo/time signature, etc. - all stuff that should realistically evolve from just idle noodling. I went home for Thanksgiving and picked the song back up on I picked it back up on 11/27, and it took me the whole weekend to come up with lyrics. I had a lot of false starts, a lot of ideas that didn't pan out, and a TON of frustration with myself. I've had similar struggles in the past (especially lately) with my songwriting, and it's such an awful feeling to not be able to get the words out of your head and onto the page in a way you want.
 
-For testing, I set up four AI critics as subagents and ran every round of revisions past the same four. None of them knew anything about the song or the assignment beyond the lyrics in front of them. The four were a hard-to-impress music journalist from an indie publication, a regular person at an open mic who likes music but doesn't play, a demanding lyric-craft teacher, and a touring indie-folk songwriter with taste like Death Cab for Cutie, Hozier, Phoebe Bridgers and Gregory Alan Isakov. Most of them went through the lyrics line by line; the open-mic listener just gave gut reactions, like they were telling a friend after the show.
+Case in point - I actually had to entirely scrap my first set of lyrics. On Saturday, I came up with this ambitious moon metaphor, where me landing on the moon was like, the "aha" moment. It SUCKED. Real bad. I took a bit of time Sunday to re-evaluate and re-write, which resulted in the lyrics we have today. It's not all bad though, since the failed draft ended up as Verse 3 ("Built a moon last night / Never got it off the ground").
 
-"Hung up" (as in hanging up the LED lights) kept reading to them as a phone call, so it became "plugged in." All four flagged an archaeology-themed version of Verse 2, too, so I rewrote it around the word maps on my desk. They also had notes on performing it, like palm-muting the banjo in the first chorus so the jump to loud in the last one lands, and leaving a beat of silence before "fuck it."
+### 🎧Testing It
+
+For testing, I leveraged four AI critics as subagents and ran every round of revisions past the same four. None of them knew anything about the song or the assignment beyond the lyrics in front of them. The four were a hard-to-impress music journalist from an indie publication, a regular person at an open mic who likes music but doesn't play, a demanding lyric-craft teacher, and a touring indie-folk songwriter with taste like Death Cab for Cutie, Hozier, Phoebe Bridgers and Gregory Alan Isakov. Most of them went through the lyrics line by line; the open-mic listener just gave gut reactions, like they were telling a friend after the show.
+
+This method was surprisingly effective. I got a lot of feedback on the lyrics, and it was all very specific and actionable. The four were very consistent in their notes, which made it easy to know what to change. For example, they all flagged the first line of Verse 1, "Purple sky I hung up," as reading like a phone call, so I changed it to "Purple sky I plugged in." I also originally had an archeology metaphor in Verse 2, which all four flagged as confusing and distracting, so I changed it to a word map, which I had used to help me ideate the lyrics in the first place.
 
 ### 🎼The Music
 
-I wrote it on banjo because it's my primary instrument at this point, and because the Creative Code side of the project projection-maps onto it, so the banjo is also the screen. It's in Double C tuning dropped a half step (f# B F# B C#), in B minor, at 104 BPM.
+|                  |                                                                                                     |
+| ---------------- | --------------------------------------------------------------------------------------------------- |
+| **Key / tuning** | B minor · Double C (a common banjo clawhammer tuning), tuned down an extra half step (f# B F# B C#) |
+| **Tempo**        | 104 BPM, 4/4                                                                                        |
+| **Length**       | 97 bars, about 3:44                                                                                 |
 
-The verse is a walkdown, the kind you hear in Summer Skin (Death Cab for Cutie), What We Left Behind (Hydromag) and Champagne Supernova (Oasis). The open 4th string holds a B underneath while one finger walks down the 3rd string, a fret at a time. The chorus lifts into a 4-bar loop in F#, and the interludes before each chorus build up into it. For the overall arc I was thinking of songs that start quiet and end loud, like Transatlanticism (Death Cab for Cutie) and I Know the End (Phoebe Bridgers). The choruses do that on a smaller scale, going from a hum over a palm-muted banjo to full volume.
+I wrote it on banjo because it's my primary instrument at this point, and because the white, circular head of a banjo makes it a nice candidate for projection mapping. Other instruments tend to be too glossy, too dark, or overall a weird shape.
 
-Ableton runs the backing tracks and the live effects on my banjo and vocal mics, and sends the audio over to TouchDesigner for the visuals. The whole arrangement is 97 bars, with a locator marking each section, plus a 2-bar click lead-in on a headphones-only track so I come in on time.
+Ableton Live runs the backing tracks and the live effects on my banjo and vocal mics, and sends the audio over to TouchDesigner for the visuals.
 
 <details class="contraband" markdown="1">
   <summary>Chords and tuning</summary>
@@ -136,20 +133,15 @@ A lot of this changed after run-throughs. My original plan had the hands start p
 
 Cueing was its own problem, because I don't have 3 hands. The visuals follow Ableton's transport and locators, so they always know where we are in the song, and moving a locator re-times the show without touching any code. A 4-button foot pedal covers play/stop, restart from the top, a color cycle, and a big reverb toggle (the visuals glow along with the reverb). Ableton can't map the pedal's messages, so TouchDesigner reads the pedal and controls Ableton itself.
 
-## 🎤The Performance
-
-<!--
-Outline (hidden on the live site):
-- This is the Assess stage for the making process, the way Verse 4 is for the song.
-- How 12/2 at Wild Provisions went. Did the hum-to-shout contrast land live?
-- Anything that broke or surprised me with the visuals.
--->
-
 ## 💭Reflection
 
-### 🎤On the Performance/Song
+(TODO - paragraph on the performance after the fact)
 
-### 🏫On The Semester
+(design is for humans - humans are imperfect, and that's okay)
+
+(chasing the idea)
+
+(not satisfied with the song, but it was a good exercise)
 
 <!--
 Reflection outline (hidden on the live site):
