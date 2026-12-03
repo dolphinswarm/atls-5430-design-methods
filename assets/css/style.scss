@@ -414,6 +414,12 @@ body {
   max-height: 260px;
 }
 
+/* Portrait (phone) videos would be taller than the screen at full width. */
+.main-content video.portrait {
+  width: auto;
+  max-height: min(80vh, 720px);
+}
+
 /* ---- code ---- */
 
 .main-content code {

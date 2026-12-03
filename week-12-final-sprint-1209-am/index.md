@@ -176,7 +176,18 @@ A lot of this changed after run-throughs. The banjo head is pretty small from a 
 
 ## 💭Reflection
 
-(TODO - paragraph on the performance after the fact)
+<video class="portrait" src="img/performance-live.mp4" width="864" height="1080" poster="img/performance-live.jpg" controls playsinline preload="none" aria-label="Live performance of 12:09 am at Wild Provisions, with the visuals projected onto the banjo head"></video>
+
+_The live performance at Wild Provisions, filmed from the audience._
+
+The performance at Wild Provisions went overall good. I got through the song in one piece, got applause and a few compliments after, the venue was very accommodating, and the tech mostly held up, though the projection broke due to the camera's position being closer than what I practiced with in my room. Treating the show as one last round of testing, it was less a test of the song and more a test of where I can actually perform it. After the experience of having performed + reviewed the performance:
+
+- **It's a LOT of equipment and setup**: An open mic has its own vocal mics and speakers, but I'd still be bringing a laptop, projector, Orbbec Femto Bolt camera, banjo, etc., then calibrating all of it before I play. Even after setting up before my intro, there was still about a minute of fiddling with the tech between my intro and the first note. That's a lot of effort for one song, even if the tech is cool. Also, setting up the equipment, calibrating, and taking it down after took a WHILE. That sort of setup would require lots of time beforehand, which some venues might not accommodate.
+- **It needs a dark room**: Thankfully, the venue dimmed the lights for me. If a venue can't do that, I can't do the song, so bringing all the equipment is for nought.
+- **The tracking is temperamental.** I'm fixing the project to accommodate for it, but even after all that, the tech can still mess up live. If the camera loses sight of the banjo tracking, it drops out. I made a change to this after the fact, so glad I had this chance to test-run it live. Additionally, getting the projection alignment to be PERFECT is hard; there's some spill you can see in the performance video.
+- **Thin lines don't read from the audience.** I already simplified the visuals after run-throughs, but in the video, the Verse 2 word map and scribbles barely show up on the banjo head. The bold scenes (the arrows, the moon, the sunlit page, the fire) came through fine, so anything that matters needs to be even bigger and bolder than I thought.
+
+---
 
 So since this is the final sprint, I also wanted to take some time to reflect on learnings from the WHOLE semester. Of which, I have three big ones, all of which manifested in this project in some way:
 
